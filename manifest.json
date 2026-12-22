@@ -1,6 +1,6 @@
 {
- "name": "PCM Study Loop",
- "short_name": "PCM Loop",
+ "name": "Study Loop",
+ "short_name": "Study Loop",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
